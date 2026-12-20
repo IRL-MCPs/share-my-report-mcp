@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IRL-MCPs/share-my-report-mcp",
+  "description": "Turn HTML reports, proposals, and styled Markdown documents into live tracked web pages.",
+  "version": "1.0.0",
+  "websiteUrl": "https://sharemyreport.com",
+  "repository": {
+    "url": "https://github.com/IRL-MCPs/share-my-report-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sharemyreport.com/mcp"
+    }
+  ]
+}

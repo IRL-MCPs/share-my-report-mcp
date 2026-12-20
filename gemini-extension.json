@@ -1,0 +1,14 @@
+{
+  "name": "share-my-report",
+  "version": "1.0.0",
+  "description": "Publish HTML reports, proposals, and styled Markdown documents to live hosted URLs with optional password protection, view-count and timestamp tracking, and optional lead capture.",
+  "mcpServers": {
+    "share-my-report": {
+      "type": "http",
+      "url": "https://sharemyreport.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

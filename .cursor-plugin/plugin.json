@@ -1,0 +1,15 @@
+{
+  "name": "share-my-report",
+  "version": "1.0.0",
+  "description": "Publish HTML reports, proposals, and styled Markdown documents to live hosted URLs with optional password protection, view-count and timestamp tracking, and optional lead capture.",
+  "displayName": "ShareMyReport",
+  "publisher": "irl-mcps",
+  "homepage": "https://sharemyreport.com",
+  "repository": "https://github.com/IRL-MCPs/share-my-report-mcp",
+  "logo": "./assets/icon.png",
+  "mcpServers": {
+    "share-my-report": {
+      "url": "https://sharemyreport.com/mcp"
+    }
+  }
+}

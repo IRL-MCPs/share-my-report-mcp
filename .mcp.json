@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "share-my-report": {
+      "type": "http",
+      "url": "https://sharemyreport.com/mcp"
+    }
+  }
+}
